@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "birding-life-list-cli"
+version = "0.1.0"
+description = "Local-first Python CLI for birders' scattered Jupyter notebooks (life list, year list, county list)"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = []
+
+[project.scripts]
+blc = "birding_cli.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

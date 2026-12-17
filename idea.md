@@ -1,0 +1,6 @@
+Problem: Birders who keep their life list, year list, and county list in scattered Jupyter notebooks (for example a life list in one notebook, a 2026 year list in another, and an Indiana county list in a third) must manually copy the same sightings between notebooks, re-type duplicates, and hand-write CSV or Markdown exports.
+Who: Hobbyist and aspiring birders who record observations in Jupyter notebooks rather than in a dedicated birding app.
+Today: They cope by opening each notebook, re-typing the same species into several notebooks, searching with Ctrl+F to hunt for duplicates, and building CSV or Markdown summaries by hand in another notebook; it hurts because the same sighting gets entered multiple times, duplicates go unnoticed, and year- and region-based summaries have to be recomputed by hand every time.
+Alternatives: eBird (web-only, requires an account, cannot import local notebook files) and Merlin Bird ID (bird identification only, has no local storage, no duplicate detection, and no export of life, year, or county lists).
+Why this wins: A local, offline Python CLI that imports notebook records, rejects duplicate (species, date) entries, summarizes lists by year and region, and exports CSV/Markdown, with an optional Ollama-backed field note writer, needs no account or internet for core features.
+VERDICT: BUILD
