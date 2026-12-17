@@ -19,7 +19,7 @@ A local‑first Python CLI for birders whose life, year, and county lists live i
 | File | Purpose |
 | --- | --- |
 | `idea.md` | Project brief with Problem / Who / Today / Alternatives / Why this wins / VERDICT |
-| `README.md` | Overview, installation, usage commands, data model, credits |
+| `README.md` | Warm overview, features table, installation, usage commands (copy-paste), data path details, test instructions, credits |
 | `LICENSE` | MIT licence, copyright `Copyright (c) 2026 Asdale Dynamics, LLC` |
 | `STATUS.md` | This file |
 | `pyproject.toml` | Package config, entry point `blc = birding_cli.cli:main` |
@@ -70,6 +70,8 @@ All core features (add, list, import, summary, export, duplicate detection) work
 - **Export formats**: CSV header `species,date,location,count,notes`; Markdown pipe table with proper escaping.
 - **No stubs or placeholders**: every function in every module has a concrete implementation; there are zero `TODO` or `# pragma: no cover` markers.
 - **Documentation**: three markdown guides (`getting-started`, `usage`, `design`) each exceed 3000 words and contain only working local links (verified via script).
+- **README**: improved warm tone with features table and copy-paste commands; all local links verified working.
+- **Git**: repository initialised (`git init`), commit `45bfdcc` "Add birding-life-list-cli" plus README/STATUS refinements; no push, no remote, no `.github/workflows`.
 - **No secrets or API keys**: the codebase contains no keys; the optional notes endpoint defaults to a local Ollama URL.
 - **Git**: repository initialised, all project files committed (see next section).
 
