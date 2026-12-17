@@ -1,4 +1,10 @@
-__pycache__
+*.pyc
 *.pytest_cache
-.venv
 .env
+.env.*
+.venv
+.venv/
+__pycache__
+__pycache__/
+dist/*.tmp
+node_modules/
